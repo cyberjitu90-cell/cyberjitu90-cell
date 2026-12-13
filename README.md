@@ -11,7 +11,7 @@ I'm a third-year CSIT student at RGPV University, expected to graduate in 2028. 
 - Git and GitHub to document my learning
 
 ## Projects
-I'm at the beginning of my project journey. I'll add projects here as I build and learn.
+- [Tic-Tac-Toe AI](https://github.com/cyberjitu90-cell/tictactoe-ai) — A C++17 console game with an unbeatable minimax opponent, input validation, and a manual test checklist.
 
 ## Interests
 AI · Game testing · Software quality assurance
