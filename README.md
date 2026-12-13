@@ -1,51 +1,20 @@
+# Hi, I'm Jitendra Barange 👋
 
-# Hi, I'm WINNER 👋
+### Third-Year CSIT Student at RGPV University | Exploring AI | C++ & DBMS | Interested in Game Testing
 
-### 🔐 Cybersecurity | 🤖 AI Agents | 🛠️ Developer Tools
+I'm a third-year CSIT student at RGPV University, expected to graduate in 2028. I'm a fresher building toward a career in AI. I know C++ and DBMS, use AI tools, and am interested in game testing—especially finding bugs and helping improve gameplay.
 
-I'm a Computer Science student exploring cybersecurity,
-AI agents, tool calling, and automation.
+## What I'm Learning
+- AI fundamentals and practical applications
+- C++ programming and DBMS concepts
+- Game testing and quality assurance basics
+- Git and GitHub to document my learning
 
-- 🔐 Learning cybersecurity, networking, and Linux
-- 🤖 Exploring AI agents and tool integration
-- 🐍 Practising Python and automation
-- 🛡️ Interested in defensive security and secure coding
-- 🚀 Building practical projects and improving my skills
+## Projects
+I'm at the beginning of my project journey. I'll add projects here as I build and learn.
 
-## 🧰 Technologies & Interests
-
-- **Languages:** Python, C/C++
-- **Cybersecurity:** Networking, Linux, Web Security
-- **AI:** AI Agents, Tool Calling, Workflow Automation
-- **Tools:** Git, GitHub, Linux security tools
-
-## 🎯 Current Goals
-
-- Build hands-on cybersecurity projects
-- Develop AI agent workflows using tools
-- Contribute to open-source projects
-- Prepare for cybersecurity internships
-
-## 📌 My Approach
-
-Learn by doing. Build projects. Document progress.
-Keep improving every day.
+## Interests
+AI · Game testing · Software quality assurance
 
 ---
-⭐ Thanks for visiting my profile!
-## Hi there 👋
-
-<!--
-**cyberjitu90-cell/cyberjitu90-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thanks for visiting my profile!
